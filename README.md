@@ -1,7 +1,5 @@
-# Nisarga Kasar – Personal Portfolio
+# Nisarga Kasar — Portfolio (v18)
 
-Open index.html locally, or upload it to a static website host such as GitHub Pages. No build or dependencies required.
+Upload index.html and certificates/ to the root of your GitHub Pages repository. If updating from v14, delete the old knowledgehub/ directory from the repository as well.
 
-Version 4 includes separate Education & Test Scores and Honours, Awards & Recognitions sections. Academic ranks remain omitted. Review recognition names and dates against official certificates before publishing. KnowledgeHub AI remains planned.
-
-No public deployment or external hosting has been configured.
+The 15 certificate copies are carried forward from v14. Review employer permissions before uploading. No private transcript or original reward-redemption documents are included.
